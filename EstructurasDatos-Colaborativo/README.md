@@ -2,7 +2,7 @@
 
 Este repositorio contiene la implementación del **Conversor de Base Numérica** en dos lenguajes distintos, como parte del **Protocolo Colaborativo - Unidad 1 (Estructuras de Datos)**.
 
-## 📂 Estructura del proyecto
+## Estructura del proyecto
 
 ```
 EstructurasDatos-Colaborativo/
@@ -13,7 +13,7 @@ EstructurasDatos-Colaborativo/
 │── README.md
 ```
 
-## 🚀 Ejecución
+## Ejecución
 
 ### Python
 Requisitos: Python 3.x instalado.
@@ -57,6 +57,6 @@ Hexadecimal : FF
 
 ---
 
-## 👤 Autor
+## Autor
 - Israel Fuentes
 - Universidad de Cartagena – Ingeniería de Software
